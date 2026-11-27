@@ -25,7 +25,8 @@ The website is designed with a simple and visually appealing interface to make b
 1. Clone this repository:
 
    ```bash
-  git clone https://github.com/Sumaiyya232/Artgram.git ```
+  git clone https://github.com/Sumaiyya232/Artgram.git 
+  ```
 
 2. Open the downloaded project folder.
 
