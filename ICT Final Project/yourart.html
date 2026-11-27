@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Art Gallery</title>
+    <link rel="stylesheet" href="yourart.css">
+</head>
+<body>
+
+    <h1>Art Gallery</h1>
+    <hr>
+
+    <div class="navbar">
+        <img src="C:\Users\Itcomplex\Desktop\1st sem\ICT Final Project\images\Somi_s__1_-removebg-preview.png" class="logo">
+        <ul>
+            <li><a href="artgallery.html">Home</a></li>
+            <li><a href="featured.html">Featured Artists</a></li>
+            <li><a href="myart.html">My Art</a></li>
+            <li><a href="yourart.html">Add Your Art</a></li>
+        </ul>
+    </div>
+
+    <br>
+    <div>
+        <a href="artgallery.html"><button type="button">Back to Homepage<span></span></button></a>
+    </div>
+
+    <h1>Submit Your Art</h1>
+    <form id="artForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="art-title">Art Title:</label><br>
+        <input type="text" id="art-title" name="art_title" required><br><br>
+
+        <label for="description">Description:</label><br>
+        <textarea id="description" name="description" rows="4" cols="50" required></textarea><br><br>
+
+        <label for="art-file">Upload Your Art (JPEG/PNG):</label><br>
+        <input type="file" id="art-file" name="art_file" accept="image/jpeg, image/png"><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        document.getElementById("artForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const formData = new FormData(this);
+            const data = {
+                name: formData.get("name"),
+                email: formData.get("email"),
+                phone: formData.get("phone"),
+                art_title: formData.get("art_title"),
+                description: formData.get("description")
+                // art_file is ignored here; handling images in C++ is complex.
+            };
+
+            fetch("http://localhost:18080/api/submit_art", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data)
+            }).then(res => {
+                if (res.ok) {
+                    alert("Art submitted successfully!");
+                    document.getElementById("artForm").reset();
+                } else {
+                    alert("Submission failed!");
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+body{
+    background-color: #c1c1bd;
+    margin: 0px;
+}
+h1{
+    font-size: 55px;
+    font-family:Garamond, sans-serif;
+    text-align: center;
+    color: #30332f;
+   
+}  
+blockquote{
+    text-align: center;
+    margin-top: 50;
+    font-size: x-large;
+    font-weight: bold;
+    color: #59001c;
+
+}
+ .navbar ul{
+    list-style-type: none;
+    background-color: #59001c8d;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+ }
+.logo{
+    margin-top:-10%;
+    width: 150px;
+    cursor: pointer;
+}
+.navbar a{
+    text-decoration: none;
+    color: #ffe6e6;
+    padding: 15px;
+    margin: 0px;
+    text-align: center;
+    display: block;
+    justify-content:space-between;
+ }
+ .navbar li{
+    float: left;
+ }
+ .navbar a:hover{
+    background-color: #653443;
+ }
+ 
+.navbar a::after{
+    content:'';
+    height: 5px;
+    width: 0;
+    background:#09175a;
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    transition: 0.5s;
+    opacity: 50%;
+}
+.navbar a:hover ::after{
+    width: 100%;
+}
+.content{
+    font-weight: bold;
+    padding: 5px;
+    text-align: center;
+    width: 85%;
+    margin: auto;
+    
+}
+.content .h2{
+    margin-top: 200%;
+    margin: auto;
+}
+.content .p{
+    margin: 100px auto;
+    font-weight:100;
+    line-height: auto;
+} 
+.content{
+    font-family:Garamond, sans-serif;
+}
+hr{
+    border-top: 2px solid #59001c;
+}
+button{
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20 px 10 px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #59001c;
+    color: #30332f;
+    background:transparent;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+span{
+    text-align: center;
+    background: #59001c;
+    height: 100%;
+    width: 0%;
+    border-radius: 25 px;
+    position: absolute;
+    left: 0%;
+    bottom: 0%;
+    z-index: -1;
+    transition: 0.6s;
+}
+button:hover{
+    color:white;
+    transition: 0.6s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover::after{
+    border: none;
+}
+body{
+    background-size: cover;
+    width: 100%;
+    background: 
+    linear-gradient(rgba(232, 223, 223, 0.432), rgba(235, 223, 223, 0.558)),
+    url('images/Art.jpeg');
+  }
+
+.banner{
+    margin-left: 20px;
+    margin-right: 20px;
+}

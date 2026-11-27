@@ -1,0 +1,298 @@
+body{
+    background-color: #c1c1bd;
+    margin: 0px;
+    background-size: auto;
+    width: auto;
+    background: 
+    linear-gradient(rgba(215, 189, 189, 0.732), rgba(215, 184, 184, 0.759)),
+    url('images/national\ gallery.jpeg');
+}
+h1{
+    font-size: 55px;
+    font-family:Garamond, sans-serif;
+    text-align: center;
+    color: #30332f;
+   
+}  
+.artist{
+    display:inline-block;
+    border: 3px solid #59001c;
+    margin: 50px;
+    width: 200px;
+}
+.artist .description{
+    padding: 8px;
+    text-align: center;
+}
+.artist img{
+    width: 100%;
+    height: 100px;
+}
+.artist:hover{
+    border: 2px solid #ffe6e6;}
+
+.artist img:hover{
+    width: 210px;
+    height: 110px;
+    transition:ease-out;
+    transition: 0.5s;
+    padding: 10px;
+}
+
+ .navbar ul{
+    list-style-type: none;
+    background-color: #59001c8d;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+ }
+.logo{
+    margin-top:-10%;
+    width: 150px;
+    cursor: pointer;
+}
+.navbar a{
+    text-decoration: none;
+    color: #ffe6e6;
+    padding: 15px;
+    margin: 0px;
+    text-align: center;
+    display: block;
+    justify-content:space-between;
+ }
+ .navbar li{
+    float: left;
+ }
+ .navbar a:hover{
+    background-color: #653443;
+ }
+ 
+.navbar a::after{
+    content:'';
+    height: 5px;
+    width: 0;
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    transition: 0.5s;
+    opacity: 50%;
+}
+.navbar a:hover ::after{
+    width: 100%;
+}
+hr{
+    border-top: 2px solid #59001c;
+}
+button{
+    margin-left:85%;
+    width: 150px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20 px 10 px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #59001c;
+    color: #30332f;
+    background:transparent;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+span{
+    text-align: center;
+    background: #59001c;
+    height: 100%;
+    width: 0%;
+    border-radius: 25 px;
+    position: absolute;
+    left: 0%;
+    bottom: 0%;
+    z-index: -1;
+    transition: 0.6s;
+}
+button:hover{
+    color:white;
+    transition: 0.6s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover::after{
+    border: none;
+}
+#artgallery{
+    margin-left: 90%;
+    text-align: center;
+    font-family: garamond;
+    color: #59001c;
+}
+
+.banner{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.claude{
+    margin: 10px;
+    padding: 1px;
+    width: 120px;
+    height: auto;
+    border: 3px solid #59001c;
+}
+.claude:hover{
+    width: 135px;
+    transition:ease-in-out;
+    transition: 0.4s;
+}
+
+.aboutartist{
+    font-size: large;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 160px;
+    margin-top: -150px;
+    background-color: #30332f7f;
+}
+.aboutartist:hover{
+    transition: ease-in;
+    transition: 0.4s;
+    background-color: #30332fcb;
+    padding: 15px;
+}
+
+h2{
+    margin:10px;
+    font-size:xx-large;
+    text-align: left;
+    font-family: garamond;
+    color: #59001c;
+}
+/*VAN GOGH*/
+
+.namegogh{
+    margin:10px;
+    font-size:xx-large;
+    text-align: left;
+    font-family: garamond;
+    color: #0d2213;
+}
+.artist2{
+    display:inline-block;
+    border: 3px solid #59001c;
+    margin: 50px;
+    width: 200px;
+}
+.artist2 .description{
+    padding: 8px;
+    text-align: center;
+}
+.artist2 img{
+    width: 100%;
+    height: 100px;
+}
+.artist2:hover{
+    border: 2px solid #ffe6e6;}
+
+.artist2 img:hover{
+    width: 210px;
+    height: 110px;
+    transition:ease-out;
+    transition: 0.5s;
+    padding: 10px;
+}
+.gogh{
+    margin: 10px;
+    padding: 1px;
+    width: 120px;
+    height: auto;
+    border: 3px solid #59001c;
+}
+.gogh:hover{
+    width: 135px;
+    transition:ease-in-out;
+    transition: 0.4s;
+}
+
+.aboutartist2{
+    font-size: large;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 160px;
+    margin-top: -150px;
+    background-color: #6534438e;
+}
+.aboutartist2:hover{
+    transition: ease-in;
+    transition: 0.4s;
+    background-color:#653443;
+    padding: 15px;
+}
+/*william*/
+
+h2 .namewill{
+    margin:10px;
+    font-size:xx-large;
+    text-align: left;
+    font-family: garamond;
+    color: #1f396e;
+}
+.artist3{
+    display:inline-block;
+    border: 3px solid #59001c;
+    margin: 50px;
+    width: 200px;
+}
+.artist3 .description{
+    padding: 8px;
+    text-align: center;
+}
+.artist3 img{
+    width: 100%;
+    height: 100px;
+}
+.artist3:hover{
+    border: 2px solid #ffe6e6;}
+
+.artist3 img:hover{
+    width: 210px;
+    height: 110px;
+    transition:ease-out;
+    transition: 0.5s;
+    padding: 10px;
+}
+.will{
+    margin: 10px;
+    padding: 1px;
+    width: 120px;
+    height: auto;
+    border: 3px solid #59001c;
+}
+.will:hover{
+    width: 135px;
+    transition:ease-in-out;
+    transition: 0.4s;
+}
+
+.aboutartist3{
+    font-size: large;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 160px;
+    margin-top: -150px;
+    background-color: #3436658e;
+}
+.aboutartist3:hover{
+    transition: ease-in;
+    transition: 0.4s;
+    background-color:#353465;
+    padding: 15px;
+}
+

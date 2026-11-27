@@ -1,0 +1,163 @@
+body{
+    background-color: #c1c1bd;
+    margin: 0px;
+}
+h1{
+    font-size: 55px;
+    font-family:Garamond, sans-serif;
+    text-align: center;
+    color: #30332f;
+   
+}  
+ .navbar ul{
+    list-style-type: none;
+    background-color: #59001c8d;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+ }
+.logo{
+    margin-top:-10%;
+    width: 150px;
+    cursor: pointer;
+}
+.navbar a{
+    text-decoration: none;
+    color: #ffe6e6;
+    padding: 15px;
+    margin: 0px;
+    text-align: center;
+    display: block;
+    justify-content:space-between;
+ }
+ .navbar li{
+    float: left;
+ }
+ .navbar a:hover{
+    background-color: #653443;
+ }
+ 
+.navbar a::after{
+    content:'';
+    height: 5px;
+    width: 0;
+    background:#09175a;
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    transition: 0.5s;
+    opacity: 50%;
+}
+.navbar a:hover ::after{
+    width: 100%;
+}
+hr{
+    border-top: 2px solid #59001c;
+}
+button{
+    width: 200px;
+    padding: 15px 0;
+    text-align: center;
+    margin: 20 px 10 px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #59001c;
+    color: #30332f;
+    background:transparent;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    margin-left: 80%;
+}
+span{
+    text-align: center;
+    background: #59001c;
+    height: 100%;
+    width: 0%;
+    border-radius: 25 px;
+    position: absolute;
+    left: 0%;
+    bottom: 0%;
+    z-index: -1;
+    transition: 0.6s;
+}
+button:hover{
+    color:white;
+    transition: 0.6s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover::after{
+    border: none;
+}
+body{
+    background-size: cover;
+    width: 100%;
+    background: 
+    linear-gradient(rgba(232, 223, 223, 0.432), rgba(235, 223, 223, 0.558)),
+    url('images/Art.jpeg');
+  }
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #59001c;
+    margin-top: 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    background:#c1c1bd;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #653443;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #6534434e;
+}
+
+input:focus, textarea:focus {
+    border-color: #59001c;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+input[type="submit"] {
+    background-color:  #59001c;
+    color: #fecbda;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 12px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color:  #59001c;
+}
